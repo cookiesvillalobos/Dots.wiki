@@ -84,7 +84,9 @@ Se desea implementar el juego multiplayer dots en el lenguaje de programación J
 **Descripción de las estructuras de datos desarrolladas**
 Se desarrolló una Lista Enlazada, de tal forma que pueda soportar todos los tipos de datos y que cada lista que se haga sólo pueda contener un tipo de dato. 
 
-![](https://www.dropbox.com/h)
+![](https://github.com/cookiesvillalobos/Dots/blob/master/Lista%20Enlazada.PNG)
+
+La imagen hace referencia a como se ven las listas enlazadas, una vez que se les va añadiendo nodos. La lista es un conjunto de nodos que cada uno tiene un enlace al siguiente, excepto el último que no apunta a nada. Las listas tienen métodos como insertar datos al inicio de la lista, ver cierto dato en un índice específico. 
 
 ------- Aquí van agregando conforme se van creando -------------
 
