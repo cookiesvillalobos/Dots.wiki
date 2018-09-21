@@ -21,18 +21,18 @@ Se desea implementar el juego multiplayer dots en el lenguaje de programación J
 ## **Planificación y administración del proyecto**
 ### Historias de usuario (SE: Servidor, CL: ClientApp, CU: Caso de Uso) 
 
-*  ●    CU-CL1: Ver los puntos en la pantalla.
-*  ●	CU-CL2: Hacer Líneas.
-*  ●	CU-CL3: Hacer figuras. 
-*  ●	CU-SE1: Esperar a que el contrincante juegue.
-*  ●	CU-SE2: Aumentar el puntaje.
-*  ●	CU-SE3: Enviar la información al otro jugador. 
-*  ●	CU-SE4: Juego terminado.
-*  ●	CU-CL4: Rellenar las figuras con color. 
-*  ●	CU-SE5: Inhabilitar la sección de figuras rellenas.
-*  ●	CU-SE6: Recibir la información del otro jugador.
-*  ●	CU-SE7: Iniciar juego.
-*  ●	CU-SE8: Cambiar de turno.
+*      CU-CL1: Ver los puntos en la pantalla.
+*  	CU-CL2: Hacer Líneas.
+*  	CU-CL3: Hacer figuras. 
+*  	CU-SE1: Esperar a que el contrincante juegue.
+* 	CU-SE2: Aumentar el puntaje.
+*  	CU-SE3: Enviar la información al otro jugador. 
+*  	CU-SE4: Juego terminado.
+*  	CU-CL4: Rellenar las figuras con color. 
+*  	CU-SE5: Inhabilitar la sección de figuras rellenas.
+*  	CU-SE6: Recibir la información del otro jugador.
+*  	CU-SE7: Iniciar juego.
+*  	CU-SE8: Cambiar de turno.
  
 
 
