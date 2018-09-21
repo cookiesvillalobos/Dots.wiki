@@ -82,6 +82,10 @@ Se desea implementar el juego multiplayer dots en el lenguaje de programación J
 
 
 **Descripción de las estructuras de datos desarrolladas**
+Se desarrolló una Lista Enlazada, de tal forma que pueda soportar todos los tipos de datos y que cada lista que se haga sólo pueda contener un tipo de dato. 
+
+![](https://www.dropbox.com/h)
+
 ------- Aquí van agregando conforme se van creando -------------
 
 
