@@ -81,7 +81,7 @@ Se desea implementar el juego multiplayer dots en el lenguaje de programación J
 ![](https://github.com/cookiesvillalobos/Dots/blob/master/User%20Stories/Cu-CL1.png)
 ![](https://github.com/cookiesvillalobos/Dots/blob/master/User%20Stories/CU-CL2.png)
 ![](https://github.com/cookiesvillalobos/Dots/blob/master/User%20Stories/CU-CL3.png)
-![](https://github.com/cookiesvillalobos/Dots/blob/master/User%20Stories/CU-CL4.png)
+![](https://github.com/cookiesvillalobos/Dots/blob/master/User%20Stories/CU-CL4..png)
 ![](https://github.com/cookiesvillalobos/Dots/blob/master/User%20Stories/CU-SE1.png)
 ![](https://github.com/cookiesvillalobos/Dots/blob/master/User%20Stories/CU-SE2.png)
 ![](https://github.com/cookiesvillalobos/Dots/blob/master/User%20Stories/CU-SE3.png)
