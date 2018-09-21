@@ -32,7 +32,24 @@ Se desea implementar el juego multiplayer dots en el lenguaje de programación J
 *  	CU-SE5: Inhabilitar la sección de figuras rellenas.
 *  	CU-SE6: Iniciar juego.
 *  	CU-SE7: Cambiar de turno.
- 
+
+## Distribución de historias de usuario por criticalidad y secuencia de uso 
+`<table> 
+<tr> <td>Celda 1</td> <td>Celda 2</td> <td>Celda 3</td> </tr>
+</table>`
+Prioridad 	Criticalidad 	Secuencia de uso 
+1 	CU-CL1	CU-CL1
+2 	CU-CL2	CU-CL2
+3 	CU-SE6	CU-SE3
+4 	CU-SE3	CU-SE7
+5 	CU-SE1	CU-SE1
+6 	CU-SE7	CU-CL3
+7 	CU-CL3	CU-CL4
+8 	CU-CL4	CU-SE5
+9 	CU-SE2	CU-SE2
+10	CU-SE5	CU-SE6
+11	CU-SE4	CU-SE4
+
 
 
 
