@@ -2,7 +2,8 @@ Proyecto I – Dots
 Instituto Tecnológico de Costa Rica 
 Área de Ingeniería en Computadores 
 Algoritmos y Estructuras de Datos I (CE 1103) 
-Segundo Semestre 2018 Valor 25%
+Segundo Semestre 2018
+Valor 25%
 Estudiantes:
 Stephanie Abigail Abarca Brenes.   
 Keyner Gómez Pana.
