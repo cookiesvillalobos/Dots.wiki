@@ -1,0 +1,1 @@
+![](https://www.google.com/search?rlz=1C1CHBF_esCR814CR814&biw=1242&bih=597&tbm=isch&sa=1&ei=0GmkW5nGCqjJ5gKqxY7YBQ&q=logo+tecnologico+de+costa+rica&oq=logo+tecnologico+de&gs_l=img.1.1.0l10.3215.7503.0.9553.11.9.0.2.2.0.413.1074.2-1j0j2.3.0....0...1c.1.64.img..6.5.1087....0.8tUUxnwTH_M#imgrc=IU65-FI-aDOjuM:)
