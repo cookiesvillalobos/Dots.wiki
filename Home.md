@@ -48,10 +48,24 @@ Se desea implementar el juego multiplayer dots en el lenguaje de programación J
 <tr> <td>9</td> <td>CU-SE2</td> <td>CU-SE2 </td> </tr>
 <tr> <td>10</td> <td>CU-SE5</td> <td>CU-SE6 </td> </tr>
 <tr> <td>11</td> <td>CU-SE4</td> <td>CU-SE4 </td> </tr>
-
-
 </table>`
-	
+
+## Plan de iteraciones.
+1. El usuario solicita iniciar una partida. (CU-SE7)
+1. La aplicación cliente le muestra al usuario la interfaz. (CU-CL1)
+1. El usuario dibuja sus primeras líneas(CU-CL2)
+1. Se envía la información al otro usuario(CU-SE3)
+1. Se cambia de turno. (CU-SE8)
+1. Se recibe información del otro usuario. (CU-SE6) 
+1. El usuario forma figuras(CU-CL3)
+1. El servidor inhabilita el área de la figura formada(CU-SE5)
+1. El servidor rellena de color el área de la figura. (CU-CL4)
+1. El servidor aumenta el puntaje del jugador(CU-SE2)
+1. Se envía la información al otro usuario(CU-SE3)
+1. Se cambia de turno. (CU-SE8)
+1. Se recibe información del otro usuario. (CU-SE6) 
+1. Cuando se acaba el espacio de la matriz se termina el juego(CU-SE4)
+
 
 **Diagrama de clase**
 ------- Aquí lo que va es una imagen --------
