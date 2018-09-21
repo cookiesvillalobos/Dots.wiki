@@ -30,9 +30,8 @@ Se desea implementar el juego multiplayer dots en el lenguaje de programación J
 *  	CU-SE4: Juego terminado.
 *  	CU-CL4: Rellenar las figuras con color. 
 *  	CU-SE5: Inhabilitar la sección de figuras rellenas.
-*  	CU-SE6: Recibir la información del otro jugador.
-*  	CU-SE7: Iniciar juego.
-*  	CU-SE8: Cambiar de turno.
+*  	CU-SE6: Iniciar juego.
+*  	CU-SE7: Cambiar de turno.
  
 
 
