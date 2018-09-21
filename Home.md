@@ -97,5 +97,12 @@ Para determinar si una línea se puede o no, realizar. Se envían las coordenada
 
 * Figuras:
 Para determinar si un cuadrado está hecho o no. Se realizó un algoritmo, donde cada línea está guardada dentro de una lista. Son dos listas, una para las líneas verticales y otra para las líneas horizontales. Ya las líneas existen y cada una de ellas tiene un atributo de si están hechas o no. Si están hechas se dibuja en la pantalla. 
+![](https://github.com/cookiesvillalobos/Dots/blob/master/Cuadros.PNG)
 
+Cada cuadrado que sea probable formar tiene un número asignado y según donde están colocados les corresponde cada línea. Cada conjunto de cuadrados está relacionado a un algoritmo de determinación según su posición en la tabla.
+
+* Matriz
+Para desarrollar la matriz se implementó un for por 9 veces y luego otros for ahí adentro que igual se repite 9 nueves. Hay una lista enlazada creada previamente que contiene otras listas, y cada lista está hecha de 0 y 1. Por lo tanto cuando se recorre la matriz cada vez que se encuentra un "1" va a generar un punto y cuando es un "0" se lo va a saltar. Esto con el fin de que los puntos a crear se encuentren separados y se pueda jugar.
+
+  
 **Problemas encontrados (bugs)**
