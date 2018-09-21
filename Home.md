@@ -66,6 +66,15 @@ Se desea implementar el juego multiplayer dots en el lenguaje de programación J
 1. Se recibe información del otro usuario. (CU-SE6) 
 1. Cuando se acaba el espacio de la matriz se termina el juego(CU-SE4)
 
+## Asignación de user stories 
+
+<tr> <td>Abigail</td> <td>Keyner</td> <td>Viviana</td> </tr>
+<tr> <td>CU-CL2</td> <td>CU-SE1</td> <td>CU-CL1 </td> </tr>
+<tr> <td>CU-CL3</td> <td>CU-SE3</td> <td>CU-CL4 </td> </tr>
+<tr> <td>CU-SE2</td> <td>CU-SE4</td> <td>CU-SE5</td> </tr>
+<tr> <td></td> <td>CU-SE7</td> <td>CU-SE6 </td> </tr>
+</table>`
+
 
 **Diagrama de clase**
 ------- Aquí lo que va es una imagen --------
