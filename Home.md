@@ -21,7 +21,7 @@ Se desea implementar el juego multiplayer dots en el lenguaje de programación J
 ## **Planificación y administración del proyecto**
 ### Historias de usuario (SE: Servidor, CL: ClientApp, CU: Caso de Uso) 
 
-*      CU-CL1: Ver los puntos en la pantalla.
+*       CU-CL1: Ver los puntos en la pantalla.
 *  	CU-CL2: Hacer Líneas.
 *  	CU-CL3: Hacer figuras. 
 *  	CU-SE1: Esperar a que el contrincante juegue.
