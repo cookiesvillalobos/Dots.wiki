@@ -87,11 +87,15 @@ Se desarrolló una Lista Enlazada, de tal forma que pueda soportar todos los tip
 ![](https://github.com/cookiesvillalobos/Dots/blob/master/Lista%20Enlazada.PNG)
 
 La imagen hace referencia a como se ven las listas enlazadas, una vez que se les va añadiendo nodos. La lista es un conjunto de nodos que cada uno tiene un enlace al siguiente, excepto el último que no apunta a nada. Las listas tienen métodos como insertar datos al inicio de la lista, ver cierto dato en un índice específico. 
+Así mismo estas a estas listas se les pueden eliminar datos, obtener el tamaño de la misma u obtener todos los datos pertenecientes a dicha lista.
 
-------- Aquí van agregando conforme se van creando -------------
 
 
 **Descripción detallada de los algoritmos desarrollados**
--------- Igual, conforme se crean se van agregando -------------
+* Líneas:
+Para determinar si una línea se puede o no, realizar. Se envían las coordenadas, de los puntos dentro de la matriz, a un método. Esta se encarga de determinar si estos puntos son adyacentes o están separados. Para determinar si son adyacentes los compara: si ambas "X" son iguales entonces revisa si las "Y" son diferentes por una unidad, si las "X" son distintas entonces revisa si las "Y" son iguales y si las "X" difieren en una unidad. Si alguno de estos casos de cumple, se permite hacer la línea, si no entonces deberá seleccionar otros puntos.
+
+* Figuras:
+Para determinar si un cuadrado está hecho o no. Se realizó un algoritmo, donde cada línea está guardada dentro de una lista. Son dos listas, una para las líneas verticales y otra para las líneas horizontales. Ya las líneas existen y cada una de ellas tiene un atributo de si están hechas o no. Si están hechas se dibuja en la pantalla. 
 
 **Problemas encontrados (bugs)**
