@@ -76,6 +76,7 @@ Se desea implementar el juego multiplayer dots en el lenguaje de programación J
 <tr> <td></td> <td>CU-SE7</td> <td>CU-SE6 </td> </tr>
 </table>`
 
+## Descomposición de cada historia de usuario.
 
 **Diagrama de clase**
 ------- Aquí lo que va es una imagen --------
