@@ -35,23 +35,22 @@ Se desea implementar el juego multiplayer dots en el lenguaje de programación J
 
 ## Distribución de historias de usuario por criticalidad y secuencia de uso 
 `<table> 
-<tr> <td>Celda 1</td> <td>Celda 2</td> <td>Celda 3</td> </tr>
+<tr> <td>Prioridad </td> <td>Criticalidad</td> <td>Secuencia de uso  </td> </tr>
+<tr> <td>1</td> <td>CU-CL1</td> <td>CU-CL1 </td> </tr>
+<tr> <td>2</td> <td>CU-CL2</td> <td>CU-CL2 </td> </tr>
+<tr> <td>3</td> <td>CU-SE6</td> <td>CU-SE3 </td> </tr>
+<tr> <td>4</td> <td>CU-SE3</td> <td>CU-SE7 </td> </tr>
+<tr> <td>5</td> <td>CU-SE1</td> <td>CU-SE1 </td> </tr>
+<tr> <td>6</td> <td>CU-SE7</td> <td>CU-CL3 </td> </tr>
+<tr> <td>7</td> <td>CU-CL3</td> <td>CU-CL4 </td> </tr>
+<tr> <td>8</td> <td>CU-CL4</td> <td>CU-SE5 </td> </tr>
+<tr> <td>9</td> <td>CU-SE2</td> <td>CU-SE2 </td> </tr>
+<tr> <td>10</td> <td>CU-SE5</td> <td>CU-SE6 </td> </tr>
+<tr> <td>11</td> <td>CU-SE4</td> <td>CU-SE4 </td> </tr>
+
+
 </table>`
-Prioridad 	Criticalidad 	Secuencia de uso 
-1 	CU-CL1	CU-CL1
-2 	CU-CL2	CU-CL2
-3 	CU-SE6	CU-SE3
-4 	CU-SE3	CU-SE7
-5 	CU-SE1	CU-SE1
-6 	CU-SE7	CU-CL3
-7 	CU-CL3	CU-CL4
-8 	CU-CL4	CU-SE5
-9 	CU-SE2	CU-SE2
-10	CU-SE5	CU-SE6
-11	CU-SE4	CU-SE4
-
-
-
+	
 
 **Diagrama de clase**
 ------- Aquí lo que va es una imagen --------
