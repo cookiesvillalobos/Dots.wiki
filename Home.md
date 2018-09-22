@@ -136,8 +136,5 @@ Para desarrollar la matriz se implementó un for por 9 veces y luego otros for a
 
 
 
-  
-**Problemas encontrados (bugs)**
-
 **HTML**
-https://github.com/cookiesvillalobos/Dots/blob/master/index.html
+https://github.com/cookiesvillalobos/Dots/blob/master/HTML.zip
