@@ -134,7 +134,7 @@ Esos números dan el índice donde de la línea que debe de estar dibujada. Hay 
 * Matriz
 Para desarrollar la matriz se implementó un for por 9 veces y luego otros for ahí adentro que igual se repite 9 nueves. Hay una lista enlazada creada previamente que contiene otras listas, y cada lista está hecha de 0 y 1. Por lo tanto cuando se recorre la matriz cada vez que se encuentra un "1" va a generar un punto y cuando es un "0" se lo va a saltar. Esto con el fin de que los puntos a crear se encuentren separados y se pueda jugar.
 
-
+![UML](https://github.com/cookiesvillalobos/Dots/blob/master/UML.jpg)
 
   
 **Problemas encontrados (bugs)**
