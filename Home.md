@@ -4,10 +4,8 @@ Instituto Tecnológico de Costa Rica
 Algoritmos y Estructuras de Datos I (CE 1103) 
 Segundo Semestre 2018
 Valor 25%
-Estudiantes:
-Stephanie Abigail Abarca Brenes.   
-Keyner Gómez Pana.
-Viviana Villalobos Valverde.
+Estudiante:
+Viviana Villalobos Valverde. 2018104702
   
   
 ## Descripción del problema
